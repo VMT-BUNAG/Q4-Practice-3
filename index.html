@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Practice 3</title>
+</head>
+
+<body>
+    <h1>JavaScript Iteration Statements</h1>
+    <p id="example"></p>
+
+    <script>
+        let Example1 = "";
+
+        for (let i = 0; i < 3; i++) {
+            Example1 += "The number is " + i + "<br>";
+        }
+
+        document.getElementById("example").innerHTML = Example1;
+    </script>
+
+    <h2>JavaScript While Loop</h2>
+    <p id="example2"></p>
+
+    <script>
+        let Example2 = "";
+
+        let j = 0;
+        while (j < 5) {
+            Example2 += "<br>The number is " + j;
+            j++;
+        }
+        document.getElementById("example2").innerHTML = Example2;
+    </script>
+
+    <h2>JavaScript do-While Loop</h2>
+
+    <p id="example3"></p>
+
+    <script>
+        let Example3 = "";
+        let k = 5;
+
+        do {
+            Example3 += "<br>The number is " + k;
+            k--;
+        }
+        while (k >= 1);
+
+        document.getElementById("example3").innerHTML = Example3;
+    </script>
+
+</body>
+</html>
